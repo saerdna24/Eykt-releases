@@ -3,6 +3,20 @@
     <channel>
         <title>Eykt</title>
         <item>
+            <title>1.3.1</title>
+            <pubDate>Tue, 22 Dec 2026 17:25:19 +0100</pubDate>
+            <sparkle:version>346</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.1/Eykt-1.3.1.zip" length="19307856" type="application/octet-stream" sparkle:edSignature="n7pdAmvcFTnp3dO9S986uiy5fskOTG4NEa7ysnqZR8JKTB55a6z5Yl3T/IntqN+EONIU/Oskk+/b3JwKiaZZCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.1/Eykt346-338.delta" sparkle:deltaFrom="338" length="2330386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ToqlBuyIc0S9x/vgh0zej0hW6NuHGvCl5nKdqQph88P3Je3T9NZg5F7qRhuZQD1tl7bNY5nNjxEzf7NNc0rMCg=="/>
+                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.1/Eykt346-328.delta" sparkle:deltaFrom="328" length="2588962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4JBDvOlmXdjQR6icKlbzY8wmP5JtB25uqpAX+SQtvlZNN1SKOSelT7ttrLMTlqDjSSAQcr1LzbsqpQd/f7kKDQ=="/>
+                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.1/Eykt346-321.delta" sparkle:deltaFrom="321" length="2986686" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W7Xqmkpl3EL3EOFaFDkDLoeiYSb61+Q+bbr/8yCyNEvxEOqxr1GnwuVvnoUMH7YIL3AASCiEmr+BeCWGRPdsBQ=="/>
+                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.1/Eykt346-317.delta" sparkle:deltaFrom="317" length="3027110" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B6tX93na+d7B6SnxSCh6tDJCVGP9O0bD8h80wwbEU9H7CPSfaOOS5+wr/vCI7EZLSyTlxJdCy5ce88Wrf9MYDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.3.0</title>
             <pubDate>Thu, 29 Oct 2026 12:30:59 +0100</pubDate>
             <sparkle:version>338</sparkle:version>
@@ -25,17 +39,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.2.0/Eykt328-321.delta" sparkle:deltaFrom="321" length="2424018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vPKWknWMQd9sEXuxRMBszxm3MjZ2lnBaW1acCIWwnm6dUfM6+52UFUsHz4EhSizvfWopne7876TgV6qkbpf6CA=="/>
                 <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.2.0/Eykt328-317.delta" sparkle:deltaFrom="317" length="2475734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CCccNLBqxRrNIgLGJ3yuD48/j9toEwni2CXMr1vZOeGs72FGPvaU1FCVRNGd9SvMFbo1GmlOtaMbimToowYQAQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.1</title>
-            <pubDate>Mon, 19 Oct 2026 19:10:21 +0200</pubDate>
-            <sparkle:version>321</sparkle:version>
-            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.1.1/Eykt-1.1.1.zip" length="18888479" type="application/octet-stream" sparkle:edSignature="LBd4jBnq2JJzwRBTq7lnjtb8s42kuWRpf+GX3ct1y05YJAIcNcpPsJUhEk/VsAOkqxUX4kVrn3sEo/lMR5cEDA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.1.1/Eykt321-317.delta" sparkle:deltaFrom="317" length="1405354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="50SziMGLeaUy5flf7kbMSXfgVrkengTwsumk+J+2ZiIpx3rJRYsZDUI3osUl9WKe3ZjKjuQCW07C4HKGrnUNDA=="/>
             </sparkle:deltas>
         </item>
     </channel>
