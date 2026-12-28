@@ -3,6 +3,21 @@
     <channel>
         <title>Eykt</title>
         <item>
+            <title>1.3.3</title>
+            <pubDate>Mon, 28 Dec 2026 22:14:25 +0100</pubDate>
+            <sparkle:version>351</sparkle:version>
+            <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.3/Eykt-1.3.3.zip" length="19313816" type="application/octet-stream" sparkle:edSignature="5CmY+gq1lDUiHfjgn02U83ND9jQxTCMSYeB2x6pl82jUPzmYM5SbgCSOcWYmWOXREiBRbEeJ5ABvQauPdAhDCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.3/Eykt351-349.delta" sparkle:deltaFrom="349" length="26294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jODxdhBVtq0XhxgZsXcfi7kxRZMgmOURb0QJUQIFhz3Rg78f9HoxX7HxmnGnUORbRjB+vWuS8NYxsZg0Bj+AAA=="/>
+                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.3/Eykt351-346.delta" sparkle:deltaFrom="346" length="30234" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zdnNcHLWnYaaFGBzq4nt8pU/906CzrdJayAQUr5hD3ko+7WTcKID8Vu8nJ49TUI3waUSkRtcAmE7YPosmN8bDA=="/>
+                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.3/Eykt351-338.delta" sparkle:deltaFrom="338" length="2332114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vzYv/dWrnjYud12Hmzgt2owhLRy/rIfG9N31Zo3FEUF0OeEjzBy7NQElVy9X837WaiX4ohGOn1Pvgtpu8179CQ=="/>
+                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.3/Eykt351-328.delta" sparkle:deltaFrom="328" length="2590322" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JTqOYmRWrdQwcoxDYNccbEEpiTspWCkkaRKAN4KzCxBI93gV5hMmqR/qIdc+qM1tdpHcjsGguRQjzf2AkPhGCA=="/>
+                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.3/Eykt351-321.delta" sparkle:deltaFrom="321" length="2987838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LghyPzIDpWXU5G/QFBXhuJeDCp+Hko1usENFiyoUCVpBGDaxh5XUXF4eTuRjto+PNCf019bAXEaOYcdl0A1oAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.3.2</title>
             <pubDate>Mon, 28 Dec 2026 21:43:45 +0100</pubDate>
             <sparkle:version>349</sparkle:version>
@@ -29,19 +44,6 @@
                 <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.1/Eykt346-328.delta" sparkle:deltaFrom="328" length="2588962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4JBDvOlmXdjQR6icKlbzY8wmP5JtB25uqpAX+SQtvlZNN1SKOSelT7ttrLMTlqDjSSAQcr1LzbsqpQd/f7kKDQ=="/>
                 <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.1/Eykt346-321.delta" sparkle:deltaFrom="321" length="2986686" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W7Xqmkpl3EL3EOFaFDkDLoeiYSb61+Q+bbr/8yCyNEvxEOqxr1GnwuVvnoUMH7YIL3AASCiEmr+BeCWGRPdsBQ=="/>
                 <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.1/Eykt346-317.delta" sparkle:deltaFrom="317" length="3027110" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B6tX93na+d7B6SnxSCh6tDJCVGP9O0bD8h80wwbEU9H7CPSfaOOS5+wr/vCI7EZLSyTlxJdCy5ce88Wrf9MYDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.3.0</title>
-            <pubDate>Thu, 29 Oct 2026 12:30:59 +0100</pubDate>
-            <sparkle:version>338</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.0/Eykt-1.3.0.zip" length="19267195" type="application/octet-stream" sparkle:edSignature="caTERc/K0Jaee+3b98XRKjk/cs+ewn+gzSrwvmIk8W4CIRVg6LNMwUrtlKtfszcXNz4c0EZAPO20aq08HpewDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.0/Eykt338-328.delta" sparkle:deltaFrom="328" length="2129230" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AamAJpiVIe8AwMML4gdAyWhuyqTWLE/RHmXWb2GLxRktkIvFlBE5tDbezJauK/o2/3GoaCwO43cbkdz5WEH8CQ=="/>
-                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.0/Eykt338-321.delta" sparkle:deltaFrom="321" length="2642642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lxiTtcp8Tfj1Qez5Fx8NcIkSbuPyvWrtVMTqOyYjF280SN7m585I0bUSy/AHtP+TufKCPxlii/K3EP/0UK6GCg=="/>
-                <enclosure url="https://github.com/saerdna24/Eykt-releases/releases/download/v1.3.0/Eykt338-317.delta" sparkle:deltaFrom="317" length="2682522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5Y28VS8l/tDUFGyM2hhl98UPrzpP6IB0XXZ25i1kOIGOHsN43BSsg+vCGAECJBaS0bmb+AiXG60D29GvlfdlBA=="/>
             </sparkle:deltas>
         </item>
     </channel>
